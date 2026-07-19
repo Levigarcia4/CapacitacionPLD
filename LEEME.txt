@@ -1,0 +1,12 @@
+CURSO E-LEARNING: HIDROCARBUROS Y COMBUSTIBLES
+
+1. Abra index.html en Google Chrome, Microsoft Edge, Safari o Firefox.
+2. No requiere conexión a internet.
+3. Incluye logotipo institucional, portada ilustrada, actividades y narración por voz mediante el motor de voz del navegador.
+4. La evaluación fue eliminada.
+5. Incluye constancia de finalización imprimible.
+6. Material de uso interno y confidencial.
+
+Nota técnica:
+La narración usa SpeechSynthesis del navegador. La voz disponible puede variar según el equipo.
+Este paquete es HTML autocontenido y puede alojarse en una intranet o LMS que admita contenido web.

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curso e-learning PLD/FT | Hidrocarburos y combustibles</title>
+<style>
+:root{
+  --azul:#0f3557; --azul2:#174f7a; --claro:#eef5fa; --verde:#17845b;
+  --amarillo:#f2b441; --rojo:#b53b42; --gris:#5f6b76; --blanco:#fff;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#e9eef3;color:#17212b}
+header{position:sticky;top:0;z-index:10;background:linear-gradient(90deg,var(--azul),var(--azul2));color:#fff;padding:14px 20px;box-shadow:0 2px 8px #0003}
+.top{display:flex;gap:18px;align-items:center;max-width:1180px;margin:auto}
+.brand{font-weight:700;flex:1}.time{font-size:.9rem;opacity:.9}
+.progress-wrap{height:8px;background:#ffffff33;border-radius:9px;overflow:hidden;margin-top:10px}
+.progress{height:100%;width:0;background:var(--amarillo);transition:.3s}
+main{max-width:1180px;margin:24px auto;padding:0 16px}
+.card{background:#fff;border-radius:18px;box-shadow:0 8px 28px #24384a18;padding:30px;min-height:610px;display:none}
+.card.active{display:block}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:center}
+.illustration{background:linear-gradient(145deg,#dcecf8,#f7fbfe);border-radius:20px;padding:28px;text-align:center}
+.illustration svg{max-width:100%;height:auto}
+h1{font-size:2.25rem;color:var(--azul);margin:.2em 0}
+h2{font-size:1.65rem;color:var(--azul);margin-top:0}
+h3{color:var(--azul2)}
+.subtitle{font-size:1.12rem;line-height:1.55;color:#394956}
+.notice{background:#fff3cd;border-left:5px solid var(--amarillo);padding:14px 16px;border-radius:8px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{background:var(--claro);padding:18px;border-radius:14px;border:1px solid #d7e5ef}
+.tile strong{display:block;color:var(--azul);margin-bottom:7px}
+.scenarios{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.scenario{padding:16px;border-radius:12px;background:#f8fafc;border-left:5px solid var(--azul2)}
+.activity{background:#f4f8fb;border:1px solid #d8e6ef;border-radius:15px;padding:20px;margin-top:22px}
+.option{display:block;background:#fff;padding:12px 14px;border:1px solid #d6dfe6;border-radius:10px;margin:8px 0;cursor:pointer}
+.option:hover{border-color:var(--azul2)}
+.feedback{margin-top:12px;padding:12px;border-radius:10px;display:none}
+.ok{background:#e1f4eb;color:#0e5f3d}.bad{background:#fde7e8;color:#8d252b}
+button{background:var(--azul2);color:#fff;border:none;border-radius:10px;padding:12px 18px;font-size:1rem;cursor:pointer}
+button:hover{filter:brightness(1.08)}
+button.secondary{background:#6b7782}
+button.success{background:var(--verde)}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+.quiz-q{margin-bottom:22px;padding-bottom:16px;border-bottom:1px solid #dde5eb}
+.result{font-size:1.2rem;padding:18px;border-radius:12px;margin-top:18px}
+.certificate{border:10px double var(--azul);padding:35px;text-align:center;background:#fffdf6}
+.certificate h2{font-size:2rem}
+.name-input{width:100%;max-width:520px;padding:12px;border-radius:9px;border:1px solid #b9c7d2;font-size:1rem}
+.small{font-size:.88rem;color:var(--gris)}
+.badge{display:inline-block;background:#dcebf6;color:var(--azul);padding:7px 10px;border-radius:20px;font-size:.85rem;margin-right:6px}
+@media(max-width:800px){.hero,.grid,.scenarios{grid-template-columns:1fr}.card{padding:20px;min-height:auto}h1{font-size:1.7rem}}
+@media print{header,.nav,.no-print{display:none!important}.card{display:none!important}.card.certificate-screen{display:block!important;box-shadow:none}.certificate{margin:0}}
+
+.logo-head{height:42px;background:#fff;border-radius:10px;padding:4px 10px;object-fit:contain}
+.cover-image{width:100%;border-radius:18px;box-shadow:0 10px 30px #0f355733;margin:16px 0 4px}
+.narration{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#edf6fb;border:1px solid #cfe2ef;padding:12px 14px;border-radius:12px;margin:16px 0}
+.narration button{padding:9px 13px}
+.narration-status{font-size:.9rem;color:#4c5c68}
+.illustrated-band{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;background:linear-gradient(145deg,#eef7fc,#fff);padding:18px;border-radius:16px;margin:18px 0}
+.illustrated-band img{width:100%;border-radius:12px}
+@media(max-width:800px){.illustrated-band{grid-template-columns:1fr}.logo-head{height:36px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <img class="logo-head" src="assets/logo_sendai.jpg" alt="Logotipo Sendai Financiera"><div class="brand">Financiera Sendai S.A. de C.V. SOFOM, E.N.R. · Capacitación PLD/FT</div>
+    <div class="time">Duración estimada: 20 minutos</div>
+  </div>
+  <div class="progress-wrap"><div id="progress" class="progress"></div></div>
+</header>
+
+<main>
+<section class="card active" data-title="Inicio">
+
+<div>
+  <img src="assets/logo_sendai.jpg" alt="Logotipo institucional Sendai Financiera" style="max-width:360px;width:70%;display:block;margin:0 auto 14px;">
+  <img class="cover-image" src="assets/portada_corporativa.png" alt="Portada ilustrada de la capacitación">
+  <div class="notice"><strong>Bienvenido a la capacitación de Detección de operaciones relacionadas a robo y contrabando de Hidrocarburos y Combustibles. </strong> Este material es de uso exclusivo de Financiera Sendai. No divulgar ni reproducir fuera de la institución.</div>
+  <div class="narration">
+    <button onclick="speakCurrent()">🔊 Escuchar narración</button>
+    <button class="secondary" onclick="pauseNarration()">⏸ Pausar</button>
+    <button class="secondary" onclick="stopNarration()">⏹ Detener</button>
+    <span class="narration-status" id="narrationStatus">Narración disponible en cada módulo.</span>
+  </div>
+</div>
+<div class="nav"><span></span><button onclick="next()">Iniciar curso</button></div>
+</section>
+
+<section class="card">
+<h2>1. Contexto y relevancia:</h2>
+<p>El robo y contrabando de hidrocarburos se ha convertido en un problema constante en México, ya que, puede generar recursos ilícitos de gran magnitud, que buscan integrarse al sistema financiero. El riesgo aparece cuando estos recursos son adquiridos, administrados, transferidos, convertidos, depositados, ocultos o utilizados para encubrir su origen, localización, destino o propiedad, sin embargo, el proceso de identificación y prevención del riesgo debe incluir los siguientes pasos:</p>
+<div class="grid">
+  <div class="tile"><strong>Identificación del Riesgo institucional:</strong>Cuál es el impacto legal, operativo, reputacional y financiero.</div>
+  <div class="tile"><strong>Obligación de análisis de la institución:</strong>Revisar desviaciones del perfil transaccional e inconsistencias de la actividad.</div>
+  <div class="tile"><strong>Acciones a realizar:</strong>Analizar, documentar, dictaminar y, cuando corresponda, reportar.</div>
+</div>
+<div class="activity">
+<h3>Actividad 1: Identifica el riesgo.</h3>
+<p>Selecciona la opción que representa una conducta de mayor exposición.</p>
+<label class="option"><input type="radio" name="a1" value="0"> Opcion a. Pago ordinario de nómina congruente con el expediente.</label>
+<label class="option"><input type="radio" name="a1" value="1"> Opcion b. Empresa recién constituida que recibe montos elevados y los dispersa el mismo día.</label>
+<label class="option"><input type="radio" name="a1" value="0"> Opcion c. Cobro mensual documentado de un crédito.</label>
+<button onclick="checkRadio('a1','fb1')">Verificar</button>
+<div id="fb1" class="feedback"></div>
+</div>
+<div class="narration"><button onclick="speakCurrent()">🔊 Escuchar narración</button><button class="secondary" onclick="pauseNarration()">⏸ Pausar</button><button class="secondary" onclick="stopNarration()">⏹ Detener</button><span class="narration-status">Narración del módulo actual.</span></div><div class="nav"><button class="secondary" onclick="prev()">Anterior</button><button onclick="next()">Continuar</button></div>
+</section>
+
+<section class="card">
+<h2>2. Escenarios identificados.</h2>
+<div class="scenarios">
+<div class="scenario"><strong>1. Robo o extracción ilícita.</strong><br>Tomas clandestinas, sustracción en ductos, refinerías, terminales o autotanques.</div>
+<div class="scenario"><strong>2. Transporte o almacenamiento irregular.</strong><br>Pipas, patios, bodegas o instalaciones sin congruencia con la actividad o permisos.</div>
+<div class="scenario"><strong>3. Comercialización ilícita.</strong><br>Operaciones de alto volumen sin capacidad operativa verificable.</div>
+<div class="scenario"><strong>4. Empresas fachada.</strong><br>De reciente constitución,con domicilios residenciales o beneficiarios finales inciertos.</div>
+<div class="scenario"><strong>5. Simulación documental.</strong><br>Facturas, contratos, pedimentos, cartas porte o permisos  que resultan incongruentes.</div>
+<div class="scenario"><strong>6. Flujos financieros atípicos.</strong><br>identificación de dispersión inmediata, efectivo estructurado, triangulación o activos virtuales.</div>
+</div>
+<div class="activity">
+<h3>Actividad 2 · Caso práctico.</h3>
+<p>Una empresa de “servicios administrativos”, creada hace tres meses y sin instalaciones visibles, recibe $28 millones y los dispersa a 18 empresas relacionadas. ¿Qué escenario predomina?</p>
+<label class="option"><input type="radio" name="a2" value="0"> Opcion a. Operación ordinaria.</label>
+<label class="option"><input type="radio" name="a2" value="1"> Opcion b. Uso de empresa fachada y flujos atípicos.</label>
+<label class="option"><input type="radio" name="a2" value="0"> Opcion c. Riesgo exclusivamente crediticio.</label>
+<button onclick="checkRadio('a2','fb2')">Verificar</button><div id="fb2" class="feedback"></div>
+</div>
+<div class="narration"><button onclick="speakCurrent()">🔊 Escuchar narración</button><button class="secondary" onclick="pauseNarration()">⏸ Pausar</button><button class="secondary" onclick="stopNarration()">⏹ Detener</button><span class="narration-status">Narración del módulo actual.</span></div><div class="nav"><button class="secondary" onclick="prev()">Anterior</button><button onclick="next()">Continuar</button></div>
+</section>
+
+<section class="card">
+<h2>3. Elementos de riesgo del cliente.</h2>
+<div class="grid">
+<div class="tile"><strong>Tipo y actividad.</strong>Personas morales, actividad empresarial, extranjeros y sectores energéticos, logísticos o de comercio exterior.</div>
+<div class="tile"><strong>Antigüedad.</strong>Empresas o cuentas de reciente apertura con operaciones de alto volumen.</div>
+<div class="tile"><strong>Beneficiario final.</strong>Estructuras opacas, cambios constantes o resistencia a entregar información.</div>
+<div class="tile"><strong>Infraestructura.</strong>Falta de instalaciones, flotilla, permisos, terminales o sin capacidad operativa.</div>
+<div class="tile"><strong>Ubicación.</strong>Ductos, puertos, fronteras, rutas logísticas o zonas de alta incidencia.</div>
+<div class="tile"><strong>Vínculos adversos.</strong>Accionistas o representantes en listas negras, comunicados, sanciones o noticias relacionadas con delitos fiscales, corrupción o delincuencia organizada.</div>
+</div>
+<div class="activity">
+<h3>Actividad 3. · Selección múltiple.</h3>
+<p>Marca los factores que elevan el riesgo.</p>
+<label class="option"><input type="checkbox" class="a3" value="1"> Opcion a. Beneficiario final no identificado.</label>
+<label class="option"><input type="checkbox" class="a3" value="1"> Opcion b. Operaciones elevadas sin infraestructura.</label>
+<label class="option"><input type="checkbox" class="a3" value="1"> Opcion c. Empresa recién constituida.</label>
+<label class="option"><input type="checkbox" class="a3" value="0"> Opcion d. Expediente completo y actividad congruente.</label>
+<button onclick="checkMulti('a3','fb3')">Verificar</button><div id="fb3" class="feedback"></div>
+</div>
+<div class="narration"><button onclick="speakCurrent()">🔊 Escuchar narración</button><button class="secondary" onclick="pauseNarration()">⏸ Pausar</button><button class="secondary" onclick="stopNarration()">⏹ Detener</button><span class="narration-status">Narración del módulo actual.</span></div><div class="nav"><button class="secondary" onclick="prev()">Anterior</button><button onclick="next()">Continuar</button></div>
+</section>
+
+<section class="card">
+<h2>4. Riesgos de la operación y geográficos.</h2>
+<div class="grid">
+<div class="tile"><strong>Abonos y retiros.</strong>Múltiples transferencias y salida inmediata hacia contrapartes no congruentes.</div>
+<div class="tile"><strong>Efectivo y uso de SPEI.</strong>Operaciones estructuradas o conceptos genéricos y no descriptivos.</div>
+<div class="tile"><strong>Comercio exterior.</strong>Pagos sin soporte fiscal, aduanero o comercial suficiente.</div>
+<div class="tile"><strong>Activos virtuales.</strong>Uso de stablecoins o criptoactivos para transferir valor o encubrir pagos.</div>
+<div class="tile"><strong>Documentación.</strong>Discrepancias entre flujo financiero, volumen, origen, destino o permisos.</div>
+<div class="tile"><strong>Ubicación Geografica.</strong>Ubicacion cerca de: Ductos, refinerías, terminales, aduanas, puertos, fronteras y rutas de transporte.</div>
+</div>
+<div class="activity">
+<h3>Actividad 4. · Semáforo de riesgo.</h3>
+<p>Una empresa de logística recibe recursos de varias contrapartes, compra stablecoins y transfiere fondos al extranjero sin justificación aparente.</p>
+<label class="option"><input type="radio" name="a4" value="0"> Opcion a. Riesgo bajo.</label>
+<label class="option"><input type="radio" name="a4" value="0"> Opcion b. Riesgo medio.</label>
+<label class="option"><input type="radio" name="a4" value="1"> Opcion c. Riesgo alto y requiere escalamiento.</label>
+<button onclick="checkRadio('a4','fb4')">Verificar</button><div id="fb4" class="feedback"></div>
+</div>
+<div class="narration"><button onclick="speakCurrent()">🔊 Escuchar narración</button><button class="secondary" onclick="pauseNarration()">⏸ Pausar</button><button class="secondary" onclick="stopNarration()">⏹ Detener</button><span class="narration-status">Narración del módulo actual.</span></div><div class="nav"><button class="secondary" onclick="prev()">Anterior</button><button onclick="next()">Continuar</button></div>
+</section>
+
+<section class="card">
+<h2>5. Indicadores para el análisis.</h2>
+<div class="scenarios">
+<div class="scenario">Actividad declarada incongruente con monto, frecuencia o naturaleza de las operaciones que realiza.</div>
+<div class="scenario">Montos elevados sin infraestructura, personal, permisos o capacidad económica compatible.</div>
+<div class="scenario">Transferencias entre empresas relacionadas sin justificación comercial clara.</div>
+<div class="scenario">Entradas y salidas con poca permanencia de recursos.</div>
+<div class="scenario">Discrepancias en contratos, facturas, pedimentos, cartas porte, permisos o volúmenes.</div>
+<div class="scenario">Pagos internacionales, divisas o activos virtuales sin razón económica aparente.</div>
+<div class="scenario">Datos comunes entre varias empresas: beneficiarios, domicilios, teléfonos o cuentas.</div>
+<div class="scenario">Negativa a proporcionar información o documentación adicional.</div>
+</div>
+<div class="notice"><strong>Importante:</strong> una señal de alerta no prueba un delito. Activa la obligación de analizar y documentar.</div>
+<div class="narration"><button onclick="speakCurrent()">🔊 Escuchar narración</button><button class="secondary" onclick="pauseNarration()">⏸ Pausar</button><button class="secondary" onclick="stopNarration()">⏹ Detener</button><span class="narration-status">Narración del módulo actual.</span></div><div class="nav"><button class="secondary" onclick="prev()">Anterior</button><button onclick="next()">Continuar</button></div>
+</section>
+
+<section class="card">
+<h2>6. Mitigantes y actuación del personal.</h2>
+<div class="grid">
+<div class="tile"><strong>Conocimiento reforzado.</strong>Aplicarlo a clientes de alto riesgo o sectores especialmente expuestos.</div>
+<div class="tile"><strong>Documentación adicional.</strong>Origen y destino de recursos, contratos, facturas, pedimentos, cartas porte, permisos y controles volumétricos.</div>
+<div class="tile"><strong>Beneficiario final.</strong>Verificar razonablemente identidad, estructura corporativa y control.</div>
+<div class="tile"><strong>Escalamiento y aprobación.</strong>Canalizar inconsistencias relevantes al Oficial de Cumplimiento o al órgano correspondiente.</div>
+<div class="tile"><strong>Coordinación interna.</strong>Fraude, tesorería, monitoreo, auditoría, jurídico y áreas de negocio.</div>
+<div class="tile"><strong>Documentación y reporte.</strong>Conservar evidencia del análisis y reportar cuando no exista justificación razonable.</div>
+</div>
+<div class="activity">
+<h3>Actividad 5. · Orden de actuación.</h3>
+<p>El orden recomendado es: <strong>detectar → analizar → solicitar soporte → escalar → documentar → dictaminar y reportar, cuando corresponda.</strong></p>
+<button onclick="document.getElementById('fb5').style.display='block'">Confirmar lectura</button>
+<div id="fb5" class="feedback ok">Correcto. El colaborador no determina responsabilidad penal; identifica, analiza y escala conforme al procedimiento interno.</div>
+</div>
+<div class="narration"><button onclick="speakCurrent()">🔊 Escuchar narración</button><button class="secondary" onclick="pauseNarration()">⏸ Pausar</button><button class="secondary" onclick="stopNarration()">⏹ Detener</button><span class="narration-status">Narración del módulo actual.</span></div><div class="nav"><button class="secondary" onclick="prev()">Anterior</button><button onclick="next()">Finalizar capacitación</button></div>
+</section>
+
+
+
+
+<section class="card certificate-screen">
+<div class="certificate">
+<img src="assets/logo_sendai.jpg" alt="Logotipo Sendai Financiera" style="max-width:300px;width:65%;margin-bottom:18px;">
+<h2>Constancia de finalización</h2>
+<p>Se hace constar que</p>
+<input id="studentName" class="name-input no-print" placeholder="Escribe el nombre del participante">
+<h1 id="printedName">Participante</h1>
+<p>concluyó la capacitación:</p>
+<h3>“Detección de operaciones relacionadas con robo y contrabando de hidrocarburos y combustibles”</h3>
+<p>Modalidad e-learning · Duración estimada: 20 minutos</p>
+<p id="certDate"></p>
+<hr>
+<p class="small">Material interno de capacitación de Financiera Sendai S.A. de C.V. SOFOM, E.N.R. La conclusión del curso no sustituye las políticas, procedimientos ni disposiciones aplicables.</p>
+<button class="success no-print" onclick="preparePrint()">Imprimir / Guardar como PDF</button>
+</div>
+<div class="nav no-print"><button class="secondary" onclick="prev()">Volver al último módulo</button><button onclick="goStart()">Reiniciar curso</button></div>
+</section>
+</main>
+
+<script>
+const cards=[...document.querySelectorAll('.card')]; let current=0; let score=0;
+function show(i){stopNarration();cards[current].classList.remove('active'); current=Math.max(0,Math.min(i,cards.length-1)); cards[current].classList.add('active'); document.getElementById('progress').style.width=((current)/(cards.length-1)*100)+'%'; window.scrollTo({top:0,behavior:'smooth'});}
+function next(){show(current+1)} function prev(){show(current-1)} function goStart(){show(0)}
+function checkRadio(name,fb){
+ const el=document.getElementById(fb), picked=document.querySelector('input[name="'+name+'"]:checked');
+ el.style.display='block';
+ if(!picked){el.className='feedback bad';el.textContent='Selecciona una respuesta.';return}
+ if(picked.value==='1'){el.className='feedback ok';el.textContent='Correcto. La combinación de reciente constitución, montos elevados y dispersión inmediata es una señal relevante.'}
+ else{el.className='feedback bad';el.textContent='Revisa nuevamente los factores de riesgo y la congruencia del perfil transaccional.'}
+}
+function checkMulti(cls,fb){
+ const els=[...document.querySelectorAll('.'+cls)], selected=els.filter(x=>x.checked);
+ const correct=selected.length===3 && selected.every(x=>x.value==='1');
+ const el=document.getElementById(fb);el.style.display='block';
+ el.className='feedback '+(correct?'ok':'bad');
+ el.textContent=correct?'Correcto. Los tres primeros factores incrementan el riesgo.':'Revisa: deben seleccionarse los factores de opacidad, falta de infraestructura y reciente constitución.';
+}
+document.getElementById('studentName').addEventListener('input',e=>document.getElementById('printedName').textContent=e.target.value.trim()||'Participante');
+function preparePrint(){
+ document.getElementById('certDate').textContent='Fecha de conclusión: '+new Date().toLocaleDateString('es-MX',{year:'numeric',month:'long',day:'numeric'});
+ window.print();
+}
+document.getElementById('certDate').textContent='Fecha de conclusión: '+new Date().toLocaleDateString('es-MX',{year:'numeric',month:'long',day:'numeric'});
+
+let narrationUtterance = null;
+function cleanNarrationText(text){
+  return text.replace(/🔊|⏸|⏹/g,' ')
+             .replace(/Anterior|Continuar|Iniciar curso|Finalizar capacitación|Imprimir \/ Guardar como PDF|Reiniciar curso/g,' ')
+             .replace(/\s+/g,' ').trim();
+}
+function speakCurrent(){
+  stopNarration();
+
+  const card = cards[current];
+  const narrationCopy = card.cloneNode(true);
+
+  // La narración excluye botones, navegación y controles interactivos.
+  narrationCopy.querySelectorAll(
+    'button, .nav, .narration, input, select, textarea, .no-print'
+  ).forEach(element => element.remove());
+
+  const text = cleanNarrationText(narrationCopy.innerText);
+
+  if(!text){
+    const status = document.getElementById('narrationStatus');
+    if(status) status.textContent = 'Esta lámina no contiene texto para narrar.';
+    return;
+  }
+
+  narrationUtterance = new SpeechSynthesisUtterance(text);
+  narrationUtterance.lang = 'es-MX';
+  narrationUtterance.rate = 0.95;
+  narrationUtterance.pitch = 1;
+
+  const voices = speechSynthesis.getVoices();
+  const esVoice =
+    voices.find(v => v.lang && v.lang.toLowerCase().startsWith('es-mx')) ||
+    voices.find(v => v.lang && v.lang.toLowerCase().startsWith('es'));
+
+  if(esVoice) narrationUtterance.voice = esVoice;
+
+  narrationUtterance.onstart = () => {
+    const status = document.getElementById('narrationStatus');
+    if(status) status.textContent = 'Reproduciendo narración...';
+  };
+
+  narrationUtterance.onend = () => {
+    const status = document.getElementById('narrationStatus');
+    if(status) status.textContent = 'Narración finalizada.';
+  };
+
+  narrationUtterance.onerror = () => {
+    const status = document.getElementById('narrationStatus');
+    if(status) status.textContent = 'No fue posible reproducir la narración.';
+  };
+
+  speechSynthesis.speak(narrationUtterance);
+}
+function pauseNarration(){
+  if(speechSynthesis.speaking){
+    if(speechSynthesis.paused) speechSynthesis.resume();
+    else speechSynthesis.pause();
+  }
+}
+function stopNarration(){
+  speechSynthesis.cancel();
+  const s=document.getElementById('narrationStatus'); if(s) s.textContent='Narración detenida.';
+}
+
+</script>
+</body></html>
